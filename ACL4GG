@@ -19,7 +19,10 @@ ruleset=🎯 全球直连,[]GEOIP,LAN,no-resolve
 ruleset=🎯 全球直连,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list
 
 ;广告拦截前置，避免被前面的直连/代理规则先命中
-ruleset=🛑 广告拦截,https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/refs/heads/master/anti-ad-clash.yaml
+;anti-AD的clash yaml是mihomo的domain payload格式，subconverter实测生成0条，已换回ACL4SSR的BanAD/BanProgramAD
+ruleset=🛑 广告拦截,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
+
+ruleset=🛑 广告拦截,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
 
 ;PSN屏蔽已收窄为账号/认证域名，不再拦截下载CDN（原PlayStation.list不再引用）
 ruleset=PSN屏蔽,[]DOMAIN-SUFFIX,playstationnetwork.com
